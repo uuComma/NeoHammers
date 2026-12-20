@@ -1,6 +1,5 @@
 package com.github.uucomma.neohammers.neoforge.data;
 
-import com.github.uucomma.neohammers.NeoHammers;
 import com.github.uucomma.neohammers.common.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -12,7 +11,7 @@ import org.jspecify.annotations.NullMarked;
 @NullMarked
 public class ModModelProvider extends ModelProvider {
     public ModModelProvider(PackOutput output) {
-        super(output, NeoHammers.MOD_ID);
+        super(output);
     }
 
     @Override

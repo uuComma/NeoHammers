@@ -23,8 +23,9 @@ public class ModRecipeProvider extends RecipeProvider {
     @Override
     protected void buildRecipes() {
         createHammer(ItemTags.PLANKS, ModItems.WOODEN_HAMMER.get());
-        createHammer(Tags.Items.COBBLESTONES, ModItems.STONE_HAMMER.get());
-        createMetalHammer(Tags.Items.STORAGE_BLOCKS_COPPER, ModItems.COPPER_HAMMER.get(), Items.COPPER_INGOT);
+        // TODO: FIXME:
+        createHammer(Tags.BlockItems.COBBLESTONES.item(), ModItems.STONE_HAMMER.get());
+        createMetalHammer(Tags.BlockItems.STORAGE_BLOCKS_COPPER.item(), ModItems.COPPER_HAMMER.get(), Items.COPPER_INGOT);
         createMetalHammer(Items.IRON_BLOCK, ModItems.IRON_HAMMER.get(), Items.IRON_INGOT);
         createMetalHammer(Items.GOLD_BLOCK, ModItems.GOLDEN_HAMMER.get(), Items.GOLD_INGOT);
         createHammer(Items.DIAMOND_BLOCK, ModItems.DIAMOND_HAMMER.get());

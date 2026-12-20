@@ -1,6 +1,5 @@
 package com.github.uucomma.neohammers.neoforge.data;
 
-import com.github.uucomma.neohammers.NeoHammers;
 import com.github.uucomma.neohammers.common.util.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -18,7 +17,7 @@ import java.util.concurrent.CompletableFuture;
 @NullMarked
 public class ModBlockTagsProvider extends BlockTagsProvider {
     public ModBlockTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, lookupProvider, NeoHammers.MOD_ID);
+        super(output, lookupProvider);
     }
 
     @Override

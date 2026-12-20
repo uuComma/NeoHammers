@@ -1,6 +1,5 @@
 package com.github.uucomma.neohammers.neoforge.data;
 
-import com.github.uucomma.neohammers.NeoHammers;
 import com.github.uucomma.neohammers.common.util.ModVillagerTrades;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -15,7 +14,7 @@ import java.util.concurrent.CompletableFuture;
 @NullMarked
 public class ModVillagerTradeTagsProvider extends TagsProvider<VillagerTrade> {
     protected ModVillagerTradeTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, Registries.VILLAGER_TRADE, lookupProvider, NeoHammers.MOD_ID);
+        super(output, Registries.VILLAGER_TRADE, lookupProvider);
     }
 
     @Override

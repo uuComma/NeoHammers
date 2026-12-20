@@ -51,7 +51,7 @@ public final class ModClientEvents {
                 accessor.neohammers$submitHitOutline(
                         poseStack,
                         submitNodeStorage,
-                        RenderTypes.secondaryBlockOutline(),
+                        RenderTypes.lines(),
                         renderState,
                         0xFF000000,
                         7,

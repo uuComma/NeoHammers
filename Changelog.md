@@ -1,3 +1,3 @@
 *Released version **{version}** for Minecraft **{mc}***
 
-- Wooden hammers are now fuel again
+- Now available for **26.4.x**!

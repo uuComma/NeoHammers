@@ -1,6 +1,5 @@
 package com.github.uucomma.neohammers.neoforge.data;
 
-import com.github.uucomma.neohammers.NeoHammers;
 import com.github.uucomma.neohammers.common.enchantment.ModEnchantments;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -13,7 +12,7 @@ import java.util.concurrent.CompletableFuture;
 @NullMarked
 public class ModEnchantmentTagsProvider extends EnchantmentTagsProvider {
     public ModEnchantmentTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, lookupProvider, NeoHammers.MOD_ID);
+        super(output, lookupProvider);
     }
 
     @Override

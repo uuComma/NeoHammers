@@ -10,7 +10,6 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.client.event.ExtractLevelRenderStateEvent;
-import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
@@ -20,11 +19,6 @@ import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 public final class NeoHammersNeoForgeClient {
     public NeoHammersNeoForgeClient(ModContainer modContainer) {
         modContainer.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
-    }
-
-    @SubscribeEvent
-    public static void renderExtraRenderStates(RenderLevelStageEvent.AfterSky event) {
-        ModClientEvents.renderExtraOutlines(event.getLevelRenderer(), event.getLevelRenderState(), event.getPoseStack());
     }
 
     @SubscribeEvent

@@ -4,7 +4,8 @@ import com.github.uucomma.neohammers.NeoHammers;
 import com.github.uucomma.neohammers.common.enchantment.ModEnchantments;
 import com.github.uucomma.neohammers.common.event.ModEvents;
 import com.github.uucomma.neohammers.common.item.ModItems;
-import fuzs.forgeconfigapiport.fabric.api.v5.ConfigRegistry;
+import fuzs.forgeconfigapiport.fabric.api.v6.ConfigRegistry;
+import fuzs.forgeconfigapiport.fabric.fml.config.ModConfig;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
@@ -29,7 +30,6 @@ import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.SetEnchantmentsFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
-import net.neoforged.fml.config.ModConfig;
 import org.jspecify.annotations.Nullable;
 
 public final class NeoHammersFabric implements ModInitializer  {
@@ -39,7 +39,7 @@ public final class NeoHammersFabric implements ModInitializer  {
         this.addCreativeModeTabContent();
         PlayerBlockBreakEvents.BEFORE.register(this::onBreakBlock);
         LootTableEvents.MODIFY.register(this::modifyLootTables);
-        ConfigRegistry.INSTANCE.register(NeoHammers.MOD_ID, ModConfig.Type.COMMON, NeoHammers.CONFIG_SPEC, NeoHammers.MOD_ID + "-local.toml");
+        ConfigRegistry.INSTANCE.register(NeoHammers.MOD_ID, ModConfig.Type.LOCAL, NeoHammers.CONFIG_SPEC);
     }
 
     private boolean onBreakBlock(Level level, Player player, BlockPos pos, BlockState state, @Nullable BlockEntity blockEntity) {

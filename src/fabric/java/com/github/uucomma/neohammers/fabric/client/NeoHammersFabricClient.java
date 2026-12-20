@@ -2,16 +2,13 @@ package com.github.uucomma.neohammers.fabric.client;
 
 import com.github.uucomma.neohammers.NeoHammers;
 import com.github.uucomma.neohammers.client.ModClientEvents;
-import fuzs.forgeconfigapiport.fabric.api.v5.client.ConfigScreenFactoryRegistry;
+import fuzs.forgeconfigapiport.fabric.api.v6.client.ConfigScreenFactoryRegistry;
+import fuzs.forgeconfigapiport.fabric.neoforge.client.gui.ConfigurationScreen;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelExtractionContext;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelExtractionEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderContext;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.level.*;
 import net.minecraft.client.renderer.state.level.BlockOutlineRenderState;
-import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 
 @Environment(EnvType.CLIENT)
 public final class NeoHammersFabricClient implements ClientModInitializer {
@@ -26,7 +23,7 @@ public final class NeoHammersFabricClient implements ClientModInitializer {
         ModClientEvents.extractExtraRenderState(context.levelState(), context.level());
     }
 
-    private boolean renderExtraRenderStates(LevelRenderContext context, BlockOutlineRenderState outlineRenderState) {
+    private boolean renderExtraRenderStates(LevelSubmitContext context, BlockOutlineRenderState renderState) {
         ModClientEvents.renderExtraOutlines(context.levelRenderer(), context.levelState(), context.poseStack());
         return true;
     }

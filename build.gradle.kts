@@ -228,7 +228,9 @@ publishMods {
         from(baseModrinthOptions)
 
         file = fabricJar
-        additionalFiles.from(fabricSourcesJar)
+        additionalFile(fabricSourcesJar) {
+            type = SOURCES_JAR
+        }
 
         modLoaders.add("fabric")
 
@@ -240,7 +242,9 @@ publishMods {
         from(baseModrinthOptions)
 
         file = neoforgeJar
-        additionalFiles.from(neoforgeSourcesJar)
+        additionalFile(neoforgeSourcesJar) {
+            type = SOURCES_JAR
+        }
 
         modLoaders.add("neoforge")
     }
